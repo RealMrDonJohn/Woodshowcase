@@ -7,33 +7,6 @@
     <title>Holzportfolio</title>
 </head>
 
-<div id="image-modal">
-    <span id="close-modal">&times;</span>
-    <img id="modal-image" src="" alt="">
-</div>
-
-<script>
-document.addEventListener("DOMContentLoaded", () => {
-    const cards = document.querySelectorAll('.card');
-    const modal = document.getElementById('image-modal');
-    const modalImg = document.getElementById('modal-image');
-
-    cards.forEach(card => {
-        card.addEventListener('click', () => {
-            const bg = window.getComputedStyle(card).backgroundImage;
-            const imgUrl = bg.replace(/^url\(["']?/, '').replace(/["']?\)$/, '');
-            modalImg.src = imgUrl;
-            modal.style.display = 'flex';
-        });
-    });
-
-    modal.addEventListener('click', (e) => {
-        if (e.target !== modalImg) {
-            modal.style.display = 'none';
-        }
-    });
-});
-</script>
 
 <body>
     <nav>
@@ -88,84 +61,71 @@ document.addEventListener("DOMContentLoaded", () => {
         <div id="borderline"></div>
     
         <section id="projects">
-            <div id="projects-container">
-                <div class="card" style="background: url(Images/Projects/1.jpg); background-position: center; background-size: contain; background-repeat: no-repeat; background-color: #111;"></div>
-<div class="card" style="background: url(Images/Projects/2.jpg); background-position: center; background-size: contain; background-repeat: no-repeat; background-color: #111;"></div>
-<div class="card" style="background: url(Images/Projects/3.jpg); background-position: center; background-size: contain; background-repeat: no-repeat; background-color: #111;"></div>
-<div class="card" style="background: url(Images/Projects/4.jpg); background-position: center; background-size: contain; background-repeat: no-repeat; background-color: #111;"></div>
-<div class="card" style="background: url(Images/Projects/6.jpg); background-position: center; background-size: contain; background-repeat: no-repeat; background-color: #111;"></div>
-<div class="card" style="background: url(Images/Projects/7.jpg); background-position: center; background-size: contain; background-repeat: no-repeat; background-color: #111;"></div>
-<div class="card" style="background: url(Images/Projects/8.jpg); background-position: center; background-size: contain; background-repeat: no-repeat; background-color: #111;"></div>
-<div class="card" style="background: url(Images/Projects/9.jpg); background-position: center; background-size: contain; background-repeat: no-repeat; background-color: #111;"></div>
-<div class="card" style="background: url(Images/Projects/10.jpg); background-position: center; background-size: contain; background-repeat: no-repeat; background-color: #111;"></div>
-<div class="card" style="background: url(Images/Projects/11.jpg); background-position: center; background-size: contain; background-repeat: no-repeat; background-color: #111;"></div>
-<div class="card" style="background: url(Images/Projects/12.jpg); background-position: center; background-size: contain; background-repeat: no-repeat; background-color: #111;"></div>
-<div class="card" style="background: url(Images/Projects/13.JPG); background-position: center; background-size: contain; background-repeat: no-repeat; background-color: #111;"></div>
-<div class="card" style="background: url(Images/Projects/14.JPG); background-position: center; background-size: contain; background-repeat: no-repeat; background-color: #111;"></div>
-<div class="card" style="background: url(Images/Projects/15.JPG); background-position: center; background-size: contain; background-repeat: no-repeat; background-color: #111;"></div>
-<div class="card" style="background: url(Images/Projects/16.JPG); background-position: center; background-size: contain; background-repeat: no-repeat; background-color: #111;"></div>
-<div class="card" style="background: url(Images/Projects/17.JPG); background-position: center; background-size: contain; background-repeat: no-repeat; background-color: #111;"></div>
-<div class="card" style="background: url(Images/Projects/18.JPG); background-position: center; background-size: contain; background-repeat: no-repeat; background-color: #111;"></div>
-<div class="card" style="background: url(Images/Projects/19.JPG); background-position: center; background-size: contain; background-repeat: no-repeat; background-color: #111;"></div>
-<div class="card" style="background: url(Images/Projects/20.JPG); background-position: center; background-size: contain; background-repeat: no-repeat; background-color: #111;"></div>
-<div class="card" style="background: url(Images/Projects/21.JPG); background-position: center; background-size: contain; background-repeat: no-repeat; background-color: #111;"></div>
-<div class="card" style="background: url(Images/Projects/22.JPG); background-position: center; background-size: contain; background-repeat: no-repeat; background-color: #111;"></div>
-<div class="card" style="background: url(Images/Projects/23.JPG); background-position: center; background-size: contain; background-repeat: no-repeat; background-color: #111;"></div>
-<div class="card" style="background: url(Images/Projects/24.JPG); background-position: center; background-size: contain; background-repeat: no-repeat; background-color: #111;"></div>
-<div class="card" style="background: url(Images/Projects/25.JPG); background-position: center; background-size: contain; background-repeat: no-repeat; background-color: #111;"></div>
-<div class="card" style="background: url(Images/Projects/26.JPG); background-position: center; background-size: contain; background-repeat: no-repeat; background-color: #111;"></div>
-<div class="card" style="background: url(Images/Projects/27.JPG); background-position: center; background-size: contain; background-repeat: no-repeat; background-color: #111;"></div>
-<div class="card" style="background: url(Images/Projects/28.JPG); background-position: center; background-size: contain; background-repeat: no-repeat; background-color: #111;"></div>
-<div class="card" style="background: url(Images/Projects/29.JPG); background-position: center; background-size: contain; background-repeat: no-repeat; background-color: #111;"></div>
-<div class="card" style="background: url(Images/Projects/30.JPG); background-position: center; background-size: contain; background-repeat: no-repeat; background-color: #111;"></div>
-<div class="card" style="background: url(Images/Projects/31.JPG); background-position: center; background-size: contain; background-repeat: no-repeat; background-color: #111;"></div>
-<div class="card" style="background: url(Images/Projects/32.JPG); background-position: center; background-size: contain; background-repeat: no-repeat; background-color: #111;"></div>
-<div class="card" style="background: url(Images/Projects/33.JPG); background-position: center; background-size: contain; background-repeat: no-repeat; background-color: #111;"></div>
-<div class="card" style="background: url(Images/Projects/34.JPG); background-position: center; background-size: contain; background-repeat: no-repeat; background-color: #111;"></div>
-<div class="card" style="background: url(Images/Projects/35.JPG); background-position: center; background-size: contain; background-repeat: no-repeat; background-color: #111;"></div>
-<div class="card" style="background: url(Images/Projects/36.JPG); background-position: center; background-size: contain; background-repeat: no-repeat; background-color: #111;"></div>
-<div class="card" style="background: url(Images/Projects/37.JPG); background-position: center; background-size: contain; background-repeat: no-repeat; background-color: #111;"></div>
-<div class="card" style="background: url(Images/Projects/38.JPG); background-position: center; background-size: contain; background-repeat: no-repeat; background-color: #111;"></div>
-<div class="card" style="background: url(Images/Projects/39.JPG); background-position: center; background-size: contain; background-repeat: no-repeat; background-color: #111;"></div>
-<div class="card" style="background: url(Images/Projects/40.JPG); background-position: center; background-size: contain; background-repeat: no-repeat; background-color: #111;"></div>
-<div class="card" style="background: url(Images/Projects/41.JPG); background-position: center; background-size: contain; background-repeat: no-repeat; background-color: #111;"></div>
-<div class="card" style="background: url(Images/Projects/42.JPG); background-position: center; background-size: contain; background-repeat: no-repeat; background-color: #111;"></div>
-<div class="card" style="background: url(Images/Projects/43.JPG); background-position: center; background-size: contain; background-repeat: no-repeat; background-color: #111;"></div>
-<div class="card" style="background: url(Images/Projects/44.JPG); background-position: center; background-size: contain; background-repeat: no-repeat; background-color: #111;"></div>
-<div class="card" style="background: url(Images/Projects/45.JPG); background-position: center; background-size: contain; background-repeat: no-repeat; background-color: #111;"></div>
-<div class="card" style="background: url(Images/Projects/46.JPG); background-position: center; background-size: contain; background-repeat: no-repeat; background-color: #111;"></div>
-<div class="card" style="background: url(Images/Projects/47.JPG); background-position: center; background-size: contain; background-repeat: no-repeat; background-color: #111;"></div>
-<div class="card" style="background: url(Images/Projects/48.JPG); background-position: center; background-size: contain; background-repeat: no-repeat; background-color: #111;"></div>
-<div class="card" style="background: url(Images/Projects/49.JPG); background-position: center; background-size: contain; background-repeat: no-repeat; background-color: #111;"></div>
-<div class="card" style="background: url(Images/Projects/50.JPG); background-position: center; background-size: contain; background-repeat: no-repeat; background-color: #111;"></div>
-<div class="card" style="background: url(Images/Projects/51.JPG); background-position: center; background-size: contain; background-repeat: no-repeat; background-color: #111;"></div>
-<div class="card" style="background: url(Images/Projects/52.JPG); background-position: center; background-size: contain; background-repeat: no-repeat; background-color: #111;"></div>
-<div class="card" style="background: url(Images/Projects/53.JPG); background-position: center; background-size: contain; background-repeat: no-repeat; background-color: #111;"></div>
-<div class="card" style="background: url(Images/Projects/54.JPG); background-position: center; background-size: contain; background-repeat: no-repeat; background-color: #111;"></div>
-<div class="card" style="background: url(Images/Projects/55.JPG); background-position: center; background-size: contain; background-repeat: no-repeat; background-color: #111;"></div>
-<div class="card" style="background: url(Images/Projects/56.JPG); background-position: center; background-size: contain; background-repeat: no-repeat; background-color: #111;"></div>
-<div class="card" style="background: url(Images/Projects/57.JPG); background-position: center; background-size: contain; background-repeat: no-repeat; background-color: #111;"></div>
-<div class="card" style="background: url(Images/Projects/58.JPG); background-position: center; background-size: contain; background-repeat: no-repeat; background-color: #111;"></div>
-<div class="card" style="background: url(Images/Projects/59.JPG); background-position: center; background-size: contain; background-repeat: no-repeat; background-color: #111;"></div>
-<div class="card" style="background: url(Images/Projects/60.JPG); background-position: center; background-size: contain; background-repeat: no-repeat; background-color: #111;"></div>
-<div class="card" style="background: url(Images/Projects/61.JPG); background-position: center; background-size: contain; background-repeat: no-repeat; background-color: #111;"></div>
-<div class="card" style="background: url(Images/Projects/62.JPG); background-position: center; background-size: contain; background-repeat: no-repeat; background-color: #111;"></div>
-<div class="card" style="background: url(Images/Projects/63.JPG); background-position: center; background-size: contain; background-repeat: no-repeat; background-color: #111;"></div>
-<div class="card" style="background: url(Images/Projects/64.JPG); background-position: center; background-size: contain; background-repeat: no-repeat; background-color: #111;"></div>
-<div class="card" style="background: url(Images/Projects/65.JPG); background-position: center; background-size: contain; background-repeat: no-repeat; background-color: #111;"></div>
-<div class="card" style="background: url(Images/Projects/66.JPG); background-position: center; background-size: contain; background-repeat: no-repeat; background-color: #111;"></div>
-<div class="card" style="background: url(Images/Projects/67.JPG); background-position: center; background-size: contain; background-repeat: no-repeat; background-color: #111;"></div>
-<div class="card" style="background: url(Images/Projects/68.JPG); background-position: center; background-size: contain; background-repeat: no-repeat; background-color: #111;"></div>
-<div class="card" style="background: url(Images/Projects/69.JPG); background-position: center; background-size: contain; background-repeat: no-repeat; background-color: #111;"></div>
-<div class="card" style="background: url(Images/Projects/70.JPG); background-position: center; background-size: contain; background-repeat: no-repeat; background-color: #111;"></div>
-<div class="card" style="background: url(Images/Projects/71.JPG); background-position: center; background-size: contain; background-repeat: no-repeat; background-color: #111;"></div>
-<div class="card" style="background: url(Images/Projects/72.JPG); background-position: center; background-size: contain; background-repeat: no-repeat; background-color: #111;"></div>
-<div class="card" style="background: url(Images/Projects/73.JPG); background-position: center; background-size: contain; background-repeat: no-repeat; background-color: #111;"></div>
-<div class="card" style="background: url(Images/Projects/74.JPG); background-position: center; background-size: contain; background-repeat: no-repeat; background-color: #111;"></div>
-<div class="card" style="background: url(Images/Projects/75.JPG); background-position: center; background-size: contain; background-repeat: no-repeat; background-color: #111;"></div>
-            </div>
+            <div id="projects-container"></div>
         </section>
     </section>
     
+
+    <div id="image-modal">
+        <span id="close-modal">&times;</span>
+        <img id="modal-image" src="" alt="">
+    </div>
+
+    <script>
+        const container = document.getElementById('projects-container');
+        const modal = document.getElementById('image-modal');
+        const modalImg = document.getElementById('modal-image');
+
+        function imageExists(url) {
+            return new Promise(resolve => {
+                const image = new Image();
+                image.onload = () => resolve(true);
+                image.onerror = () => resolve(false);
+                image.src = url;
+            });
+        }
+
+        async function loadGallery() {
+            let missing = 0;
+
+            for (let i = 1; missing < 3; i++) {
+                if (i === 5) continue;
+
+                const extensions = i < 13 ? ['jpg', 'JPG'] : ['JPG', 'jpg'];
+                let imageUrl = null;
+
+                for (const extension of extensions) {
+                    const url = `Images/Projects/${i}.${extension}`;
+                    if (await imageExists(url)) {
+                        imageUrl = url;
+                        break;
+                    }
+                }
+
+                if (!imageUrl) {
+                    missing++;
+                    continue;
+                }
+
+                missing = 0;
+                const card = document.createElement('div');
+                card.className = 'card';
+                card.style.background = `url("${imageUrl}") center / contain no-repeat #111`;
+                card.addEventListener('click', () => {
+                    modalImg.src = imageUrl;
+                    modal.style.display = 'flex';
+                });
+                container.appendChild(card);
+            }
+        }
+
+        modal.addEventListener('click', (e) => {
+            if (e.target !== modalImg) {
+                modal.style.display = 'none';
+            }
+        });
+
+        loadGallery();
+    </script>
 </body>
 </html>
