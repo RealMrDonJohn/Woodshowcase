@@ -1,163 +1,131 @@
-<!doctype html>
-<html lang="de">
+<!DOCTYPE html>
+<html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Holzarbeiten und Projekte der Drechselstube Bujok.">
-  <title>Drechselstube Bujok</title>
-  <link rel="stylesheet" href="style.css">
-  
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Holzportfolio</title>
 </head>
+
+
 <body>
-  <main class="page">
-    <nav class="site-nav" aria-label="Hauptnavigation">
-      <div class="links-container"><a href="#hero">Willkommen</a><a href="#welcome">Über mich</a><a href="#projects">Projekte</a></div>
-    </nav>
-    <section id="hero" class="hero">
-      <div class="hero-copy">
-        <p class="hero-kicker">Hobbydrechseln &amp; Holzkunst</p>
-        <h1 id="hero-text-main">Drechselstube <span>Bujok</span></h1>
-        <p class="hero-sub">Einblicke in meine Werkstatt und meine Arbeiten aus Holz.</p>
-        <a href="#projects" class="hero-action">Projekte entdecken</a>
-      </div>
-      <div class="hero-visual">
-        <img class="hero-photo" src="Images/hero_image.jpg" alt="Drechselarbeit mit fliegenden Holzspänen" fetchpriority="high">
-      </div>
-    </section>
-    <div class="content">
-      <section id="welcome" class="welcome">
-        <div id="welcome-container" class="welcome-copy">
-          <h2 id="welcome-text-main">Hallo, Begeisterte des Drechselns</h2>
-          <p>Ich arbeite in meiner Freizeit gerne mit Holz und teile meine Projekte hier mit der Welt.</p>
+    <nav>
+        <input type="checkbox" id="sidebar-active">
+        <label for="sidebar-active" class="open-sidebar-button">
+            <svg width="32" height="32" viewBox="0 0 52 52" xmlns="http://www.w3.org/2000/svg"><path d="M50,12.5H2a2,2,0,0,1,0-4H50a2,2,0,0,1,0,4Z"/><path d="M50,28H2a2,2,0,0,1,0-4H50a2,2,0,0,1,0,4Z"/><path d="M50,43.5H2a2,2,0,0,1,0-4H50a2,2,0,0,1,0,4Z"/></svg>
+        </label>
+
+        <label for="sidebar-active" id="overlay"></label>
+        <div class="links-container">
+            <label for="sidebar-active" class="close-sidebar-button">
+                <svg width="28px" height="28px" viewBox="0 0 52 52" xmlns="http://www.w3.org/2000/svg"><path d="M28.94,26,51.39,3.55A2.08,2.08,0,0,0,48.45.61L26,23.06,3.55.61A2.08,2.08,0,0,0,.61,3.55L23.06,26,.61,48.45A2.08,2.08,0,0,0,2.08,52a2.05,2.05,0,0,0,1.47-.61L26,28.94,48.45,51.39a2.08,2.08,0,0,0,2.94-2.94Z"/></svg>
+            </label>
+
+            <a href="#hero">Willkommen</a>
+            <a href="#projects">Projekte</a>
         </div>
-        <figure id="owner-container" class="owner">
-          <div class="owner-visual"><img id="owner-image" src="Images/Projects/5.jpg" alt="Blick in die Drechselwerkstatt" loading="lazy"></div>
-          <figcaption><strong>Papa Bujok</strong><span>Hobbydrechsler</span></figcaption>
-        </figure>
-      </section>
-      <section id="projects" class="projects">
-        <div class="section-header"><div><h2>Meine Projekte</h2><p>Entdecke meine Arbeiten aus Holz.</p></div><p class="photo-hint">Bild antippen zum Vergrößern</p></div>
-        <div id="projects-container" class="gallery" aria-busy="true"></div>
-        <p id="gallery-status" role="status">Die Galerie wird geladen …</p>
-      </section>
+    </nav>
+
+    <section id="hero">
+        <div id="hero-container">
+            <div id="hero-text-main">
+                Drechselstube Bujok
+            </div>
+            <!-- <div id="hero-text-sub">
+                Holzkunstwerke
+            </div> -->
+        </div>
+    </section>
+
+    <section id="background">
+        <section id="welcome">
+            <div id="welcome-container">
+                <div id="welcome-text-main">
+                    Hallo, Begeisterte des Drechselns
+                </div>
+                <div id="welcome-text-sub">
+                    Ich arbeite in meiner Freizeit gerne mit Holz und teile meine Projekte hier mit der Welt.
+                </div>
+            </div>
+            <div id="owner-container">
+                <div id="owner-image"></div>
+                <div id="owner-image-text-main">
+                    Hobbydrechsler
+                </div>
+                <div id="welcome-text-sub">
+                    Papa Bujok
+                </div>
+            </div>
+        </section>
+
+        <div id="borderline"></div>
+    
+        <section id="projects">
+            <div id="projects-container"></div>
+        </section>
+    </section>
+    
+
+    <div id="image-modal">
+        <span id="close-modal">&times;</span>
+        <img id="modal-image" src="" alt="">
     </div>
-    <footer class="site-footer"><span>Drechselstube Bujok</span><a href="#hero">Nach oben ↑</a></footer>
-  </main>
-  <dialog id="image-modal" aria-label="Bildgroßansicht">
-    <div class="modal-inner">
-      <button id="close-modal" class="lightbox-control close" aria-label="Bild schließen">×</button>
-      <button id="prev-image" class="lightbox-control previous" aria-label="Vorheriges Bild">‹</button>
-      <div class="modal-frame"><img id="modal-image" alt="Vergrößertes Projektfoto"><p id="image-position" aria-live="polite"></p></div>
-      <button id="next-image" class="lightbox-control next" aria-label="Nächstes Bild">›</button>
-    </div>
-  </dialog>
-  <!-- Maschinell erzeugte Bilderliste; funktioniert auch ohne Webserver (file://). -->
-  <script src="Images/Thumbnails/gallery.js"></script>
-  <script>
-    const photos = Array.isArray(window.galleryPhotos) ? window.galleryPhotos : [];
-    const gallery = document.querySelector('#projects-container');
-    const status = document.querySelector('#gallery-status');
-    const modal = document.querySelector('#image-modal');
-    const modalImage = document.querySelector('#modal-image');
-    let current = 0;
-    let trigger = null;
-    let requestId = 0;
-    let pendingImage = null;
-    const position = document.querySelector('#image-position');
 
-    function renderGallery() {
-      const fragment = document.createDocumentFragment();
-      for (const [i, photo] of photos.entries()) {
-        const card = document.createElement('button');
-        const frame = document.createElement('span');
-        const img = document.createElement('img');
-        card.type = 'button';
-        card.className = 'card';
-        card.setAttribute('aria-label', 'Projektfoto ' + photo.number + ' vergrößern');
-        card.style.setProperty('--photo-ratio', photo.width + ' / ' + photo.height);
-        frame.className = 'card-media';
+    <script>
+        const container = document.getElementById('projects-container');
+        const modal = document.getElementById('image-modal');
+        const modalImg = document.getElementById('modal-image');
 
-        // Nur die kleine WebP-Datei laden, sobald sie in die Nähe des Sichtbereichs kommt.
-        img.loading = 'lazy';
-        img.decoding = 'async';
-        img.width = photo.width;
-        img.height = photo.height;
-        img.alt = 'Holzarbeit – Projektfoto ' + photo.number;
-        img.src = photo.thumbnail;
+        function imageExists(url) {
+            return new Promise(resolve => {
+                const image = new Image();
+                image.onload = () => resolve(true);
+                image.onerror = () => resolve(false);
+                image.src = url;
+            });
+        }
 
-        frame.append(img);
-        card.append(frame);
-        card.addEventListener('click', () => { trigger = card; openImage(i); });
-        fragment.append(card);
-      }
-      gallery.append(fragment);
-      status.textContent = !Array.isArray(window.galleryPhotos)
-        ? 'Die Bilderliste fehlt. Bitte zuerst die Vorschaubilder erstellen.'
-        : photos.length
-          ? photos.length + ' Projektfotos'
-          : 'Momentan sind keine Projektbilder verfügbar.';
-      gallery.setAttribute('aria-busy', 'false');
-    }
+        async function loadGallery() {
+            let missing = 0;
 
-    function cancelOriginal() {
-      requestId++;
-      if (pendingImage) {
-        pendingImage.onload = null;
-        pendingImage.onerror = null;
-        pendingImage.removeAttribute('src');
-        pendingImage = null;
-      }
-    }
+            for (let i = 1; missing < 3; i++) {
+                if (i === 5) continue;
 
-    function openImage(index) {
-      if (!photos.length) return;
-      cancelOriginal();
-      const id = requestId;
-      current = (index + photos.length) % photos.length;
-      const photo = photos[current];
-      const counter = (current + 1) + ' / ' + photos.length;
+                const extensions = i < 13 ? ['jpg', 'JPG'] : ['JPG', 'jpg'];
+                let imageUrl = null;
 
-      // Sofort die Vorschau zeigen; das Original nur für dieses Bild nachladen.
-      modalImage.src = photo.thumbnail;
-      modalImage.alt = 'Vergrößertes Projektfoto ' + photo.number;
-      position.textContent = counter + ' · Original lädt …';
-      if (!modal.open) {
-        modal.showModal();
-        document.body.classList.add('modal-open');
-        document.querySelector('#close-modal').focus();
-      }
+                for (const extension of extensions) {
+                    const url = `Images/Projects/${i}.${extension}`;
+                    if (await imageExists(url)) {
+                        imageUrl = url;
+                        break;
+                    }
+                }
 
-      const original = new Image();
-      pendingImage = original;
-      original.onload = () => {
-        if (id !== requestId || !modal.open) return;
-        modalImage.src = original.src;
-        position.textContent = counter;
-        pendingImage = null;
-      };
-      original.onerror = () => {
-        if (id !== requestId || !modal.open) return;
-        // Vorschau bleibt sichtbar, falls das Original nicht geladen werden kann.
-        position.textContent = counter + ' · Original nicht verfügbar';
-        pendingImage = null;
-      };
-      original.src = photo.url;
-    }
-    function closeImage(){if(modal.open)modal.close();}
-    document.querySelector('#close-modal').onclick=closeImage;
-    document.querySelector('#prev-image').onclick=()=>openImage(current-1);
-    document.querySelector('#next-image').onclick=()=>openImage(current+1);
-    modal.addEventListener('click',event=>{if(event.target===modal || event.target.classList.contains('modal-inner') || event.target.classList.contains('modal-frame') || event.target.id === 'image-position') closeImage();});
-    modal.addEventListener('close',()=>{cancelOriginal();document.body.classList.remove('modal-open');trigger?.focus({preventScroll:true});});
-    document.addEventListener('keydown',event=>{
-      if(!modal.open)return;
-      if(event.key==='ArrowLeft'){event.preventDefault();openImage(current-1);}
-      if(event.key==='ArrowRight'){event.preventDefault();openImage(current+1);}
-    });
-    let startX=null;
-    modalImage.addEventListener('touchstart',e=>{startX=e.changedTouches[0].clientX;},{passive:true});
-    modalImage.addEventListener('touchend',e=>{if(startX===null)return;const delta=e.changedTouches[0].clientX-startX;if(Math.abs(delta)>50)openImage(current+(delta<0?1:-1));startX=null;},{passive:true});
-    renderGallery();
-  </script>
+                if (!imageUrl) {
+                    missing++;
+                    continue;
+                }
+
+                missing = 0;
+                const card = document.createElement('div');
+                card.className = 'card';
+                card.style.background = `url("${imageUrl}") center / contain no-repeat #111`;
+                card.addEventListener('click', () => {
+                    modalImg.src = imageUrl;
+                    modal.style.display = 'flex';
+                });
+                container.appendChild(card);
+            }
+        }
+
+        modal.addEventListener('click', (e) => {
+            if (e.target !== modalImg) {
+                modal.style.display = 'none';
+            }
+        });
+
+        loadGallery();
+    </script>
 </body>
 </html>
