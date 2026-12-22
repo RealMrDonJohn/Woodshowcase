@@ -254,7 +254,7 @@ img {
     align-items: center;
     gap: clamp(36px, 7vw, 100px);
     padding: clamp(48px, 8vw, 108px) 0;
-    border-bottom: 1px solid #303030;
+    border-bottom: 1px solid var(--main-theme-color);
 }
 
 .welcome-copy {
